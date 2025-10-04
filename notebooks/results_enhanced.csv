@@ -1,0 +1,7 @@
+,mode,embed_model,dim,top_k,exact_match,f1
+0,enhanced,sentence-transformers/all-MiniLM-L6-v2,384,3,44.553376906318086,52.37785547200176
+1,enhanced,sentence-transformers/all-MiniLM-L6-v2,384,5,20.043572984749456,25.525011068902003
+2,enhanced,sentence-transformers/all-MiniLM-L6-v2,384,10,20.043572984749456,25.525011068902003
+3,enhanced,sentence-transformers/all-mpnet-base-v2,768,3,43.89978213507625,51.68852877213499
+4,enhanced,sentence-transformers/all-mpnet-base-v2,768,5,19.389978213507625,24.146434197662618
+5,enhanced,sentence-transformers/all-mpnet-base-v2,768,10,19.389978213507625,24.146434197662618

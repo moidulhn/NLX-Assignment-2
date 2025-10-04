@@ -1,0 +1,34 @@
+[
+  {
+    "system": "naive",
+    "user_input": "Does the state court rule on the conformity of laws?",
+    "retrieved_contexts": [
+      "Judicial authority is vested in the Regional Court at Vaduz, the Princely High Court of Appeal at Vaduz, the Princely Supreme Court, the Administrative Court, and the State Court. The State Court rules on the conformity of laws with the constitution. The State Court has five members elected by the parliament.",
+      ";Government and law",
+      "Economy and law links"
+    ],
+    "response": "The following is the list of jurisdictions that the State Court has.",
+    "reference": "Yes",
+    "faithfulness": NaN,
+    "answer_relevancy": NaN,
+    "context_precision": NaN,
+    "context_recall": NaN,
+    "ragas_overall": 0.0
+  },
+  {
+    "system": "enhanced",
+    "user_input": "Does the state court rule on the conformity of laws?",
+    "retrieved_contexts": [
+      "Judicial authority is vested in the Regional Court at Vaduz, the Princely High Court of Appeal at Vaduz, the Princely Supreme Court, the Administrative Court, and the State Court. The State Court rules on the conformity of laws with the constitution. The State Court has five members elected by the parliament.",
+      ";Government and law",
+      "Economy and law links"
+    ],
+    "response": "The following is the list of jurisdictions that the State Court has.",
+    "reference": "Yes",
+    "faithfulness": NaN,
+    "answer_relevancy": NaN,
+    "context_precision": NaN,
+    "context_recall": NaN,
+    "ragas_overall": 0.0
+  }
+]

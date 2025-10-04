@@ -1,0 +1,4 @@
+{
+  "passages": "hf://datasets/rag-datasets/rag-mini-wikipedia/data/passages.parquet/part.0.parquet",
+  "qa_test": "hf://datasets/rag-datasets/rag-mini-wikipedia/data/test.parquet/part.0.parquet"
+}

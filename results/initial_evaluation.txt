@@ -1,0 +1,59 @@
+
+Prompting Strategies and Evaluation Results
+
+Strategy: Simple
+Prompt:
+
+text
+Context:
+{ctx}
+Question: {question}
+Answer?
+Given the following context:
+{ctx}
+Answer the following question:
+{question}
+Baseline metrics (EM/F1):
+{'exact_match': 44.0, 'f1': 48.009269012898784}
+
+Strategy: CoT (Chain-of-Thought)
+Prompt:
+
+text
+Context:
+{ctx}
+Question: {question}
+Think carefully and answer very briefly:
+Consider the following information:
+{ctx}
+Now, think of the information in the context of the following question:
+{question}
+Based on the question, review the information in the context of the question and generate a concise answer.
+After you get the answer, compare it with the context to ensure its correctness.
+Finally, provide a brief and accurate answer to the question. Do not add any or make it verbose.
+Use the minimum amount of words possible.
+Baseline metrics (EM/F1):
+{'exact_match': 26.0, 'f1': 34.41683074365684}
+
+Strategy: Persona
+Prompt:
+
+text
+You are a truthful AI agent who is careful and considers the context deeply.
+
+Given the following context:
+{ctx}
+Answer the following question:
+{question}
+Baseline metrics (EM/F1):
+{'exact_match': 40.0, 'f1': 44.009269012898784}
+
+Notes:
+
+{ctx} and {question} are placeholders for the retrieved context and the user question, respectively.
+
+These results show that the "Simple" prompt performed best on this dataset, followed by "Persona," with "CoT" underperforming in this setting.
+
+Prompts can be further tuned or combined for additional experimentation.
+
+This format is ready for direct copy-paste into your notepad or report.
